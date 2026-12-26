@@ -1,0 +1,14 @@
+{
+  "status": "PASSED",
+  "mamba_output_max_abs_error": 0.0,
+  "mamba_input_gradient_max_abs_error": 9.313225746154785e-10,
+  "mamba_parameter_gradient_max_abs_error": 2.9802322387695312e-08,
+  "upstream_reference_comparison": "Reviewed local upstream Mamba-1 definitions, unfused PyTorch recurrence, tiny synthetic sequences; no upstream code bundled",
+  "private_checkpoint_copied": false,
+  "real_MRI_inference_executed": false,
+  "historical_state_key_comparison": {
+    "matching_active_parameter_names_and_shapes": 77,
+    "forward_equivalence_for_corrected_layout": false,
+    "checkpoint_loading_supported_by_current_release": false
+  }
+}

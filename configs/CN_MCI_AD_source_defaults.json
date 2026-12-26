@@ -1,0 +1,20 @@
+{
+  "task": "CN_MCI_AD",
+  "class_names": [
+    "CN",
+    "MCI",
+    "AD"
+  ],
+  "layout": "corrected",
+  "mamba_backend": "upstream",
+  "clip_path": "YOUR_LOCAL_CLIP_TEXT_CHECKPOINT",
+  "epochs": 50,
+  "lr": 0.0001,
+  "weight_decay": 0.001,
+  "label_smoothing": 0.08,
+  "batch_size": 4,
+  "seed": 42,
+  "augmentation": "three_class",
+  "provenance": "Inspected full-model source hyperparameters, used as starting points for new corrected-layout training. Historical run settings may differ; this implementation does not reproduce archived full-model predictions or establish their reported accuracy.",
+  "regularization_profile": "three_class"
+}

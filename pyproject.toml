@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adni-multimodal-reproduction"
+version = "0.1.0"
+description = "Dataset-free corrected implementation of the MRI–clinical Mamba/gated-attention architecture"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2,<3", "numpy>=1.26,<3", "nibabel>=5.2,<6", "monai>=1.4,<2", "scikit-learn>=1.4,<2"]
+
+[project.optional-dependencies]
+text = ["transformers>=4.40,<5"]
+cuda = ["mamba-ssm>=2.2,<3"]
+test = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+include = ["adni_multimodal*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

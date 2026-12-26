@@ -1,0 +1,139 @@
+{
+  "task": "CN_MCI_AD",
+  "num_classes": 3,
+  "class_names": [
+    "CN",
+    "MCI",
+    "AD"
+  ],
+  "manifest_class_block_order": [
+    "CN",
+    "MCI",
+    "AD"
+  ],
+  "n_scans": 3300,
+  "n_subjects": 1291,
+  "class_counts": {
+    "CN": 1332,
+    "MCI": 1541,
+    "AD": 427
+  },
+  "outer_folds": 10,
+  "outer_test_membership_once": true,
+  "saved_split_arrays_authoritative": true,
+  "folds": [
+    {
+      "fold": 1,
+      "file": "fold1_indices.npz",
+      "sha256": "d0856d1068f60e026de37072959de1e0604b71397ff1ad6966f77a7969bd9173",
+      "sizes": {
+        "train_idx": 2674,
+        "val_idx": 296,
+        "test_idx": 330
+      },
+      "subject_separation_verified": true
+    },
+    {
+      "fold": 2,
+      "file": "fold2_indices.npz",
+      "sha256": "efc81cacb4b53eb44a36e17ad951dfd1be01af288bd63c2e8e10515c5698f7d4",
+      "sizes": {
+        "train_idx": 2681,
+        "val_idx": 298,
+        "test_idx": 321
+      },
+      "subject_separation_verified": true
+    },
+    {
+      "fold": 3,
+      "file": "fold3_indices.npz",
+      "sha256": "5e1e58cbe1b7ed50b6a6cf9f874251b8f32e591f5a654eac115756b8f559795d",
+      "sizes": {
+        "train_idx": 2677,
+        "val_idx": 310,
+        "test_idx": 313
+      },
+      "subject_separation_verified": true
+    },
+    {
+      "fold": 4,
+      "file": "fold4_indices.npz",
+      "sha256": "d6a33baca179d58b75d49667dd26d2ee1e9fdf5ce6fe1d38dd9d8f49ddcc9382",
+      "sizes": {
+        "train_idx": 2668,
+        "val_idx": 287,
+        "test_idx": 345
+      },
+      "subject_separation_verified": true
+    },
+    {
+      "fold": 5,
+      "file": "fold5_indices.npz",
+      "sha256": "7808c3f8b77d923d6545fa4cc7e40a9cf805076d52b8b4d6681ac8c1578e28e1",
+      "sizes": {
+        "train_idx": 2689,
+        "val_idx": 284,
+        "test_idx": 327
+      },
+      "subject_separation_verified": true
+    },
+    {
+      "fold": 6,
+      "file": "fold6_indices.npz",
+      "sha256": "c86049845b91f428caff548d861790a47b4f80c6aaf6b51261e751455a94c985",
+      "sizes": {
+        "train_idx": 2652,
+        "val_idx": 324,
+        "test_idx": 324
+      },
+      "subject_separation_verified": true
+    },
+    {
+      "fold": 7,
+      "file": "fold7_indices.npz",
+      "sha256": "b608451d3241734d911b6182f4d3225bcb2dd226943fa533c56637c7a5ea2709",
+      "sizes": {
+        "train_idx": 2661,
+        "val_idx": 294,
+        "test_idx": 345
+      },
+      "subject_separation_verified": true
+    },
+    {
+      "fold": 8,
+      "file": "fold8_indices.npz",
+      "sha256": "71b1308f45c737bf11c4064aea0617b37dd698543a6dc017c62de2f0ad45ac2e",
+      "sizes": {
+        "train_idx": 2696,
+        "val_idx": 283,
+        "test_idx": 321
+      },
+      "subject_separation_verified": true
+    },
+    {
+      "fold": 9,
+      "file": "fold9_indices.npz",
+      "sha256": "d4d0dbe79e2136bf8c97ebbb3f59c550e3209ddb56fdb4865441e472a070b1ff",
+      "sizes": {
+        "train_idx": 2665,
+        "val_idx": 290,
+        "test_idx": 345
+      },
+      "subject_separation_verified": true
+    },
+    {
+      "fold": 10,
+      "file": "fold10_indices.npz",
+      "sha256": "94eae4cbcd8bc70c61fc81fed74f321ad5068abebce8f7e1e7eea1d82659336b",
+      "sizes": {
+        "train_idx": 2687,
+        "val_idx": 284,
+        "test_idx": 329
+      },
+      "subject_separation_verified": true
+    }
+  ],
+  "order_file": "sample_order_sha256.csv",
+  "order_file_sha256": "417f1738609c90687c56403a4ee98a2caf4c2ff9eb52c3713f334bab51582bfe",
+  "metadata_note": "Index arrays and one-way filename fingerprints only; no MRI, clinical values, raw filenames or participant identifiers."
+}

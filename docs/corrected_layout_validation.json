@@ -1,0 +1,54 @@
+{
+  "included_layouts": [
+    "corrected"
+  ],
+  "synthetic_only": true,
+  "new_real_data_training": false,
+  "environment": {
+    "torch": "2.15.0",
+    "numpy": "2.5.4",
+    "monai": "1.6.1",
+    "nibabel": "5.5.0",
+    "scikit-learn": "1.9.1"
+  },
+  "unit_checks": {
+    "passed": 13,
+    "failures": 0,
+    "errors": 0
+  },
+  "synthetic_forward_backward": [
+    {
+      "layout": "corrected",
+      "output_shape": [
+        1,
+        2
+      ],
+      "loss": 0.31100648641586304,
+      "all_active_branches_receive_finite_gradients": true,
+      "synthetic_only": true,
+      "downloads": false
+    },
+    {
+      "layout": "corrected",
+      "output_shape": [
+        1,
+        3
+      ],
+      "loss": 0.8737494945526123,
+      "all_active_branches_receive_finite_gradients": true,
+      "synthetic_only": true,
+      "downloads": false
+    }
+  ],
+  "alternate_layout_option_removed": true,
+  "legacy_loader_removed": true,
+  "legacy_training_config_rejected_before_data_access": true,
+  "inference_guards": {
+    "legacy_metadata_rejected": true,
+    "missing_metadata_rejected": true,
+    "inconsistent_metadata_rejected": true
+  },
+  "split_assets_unchanged": 48,
+  "saved_npz_folds_unchanged": 40,
+  "status": "PASSED"
+}

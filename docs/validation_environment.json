@@ -1,0 +1,16 @@
+{
+  "model_image_checks": {
+    "torch": "2.8.0",
+    "numpy": "1.26.4",
+    "monai": "1.4.0",
+    "nibabel": "5.3.2",
+    "python": "3.12.6"
+  },
+  "split_metric_checks": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "nibabel": "5.5.0",
+    "python": "3.12.6"
+  }
+}

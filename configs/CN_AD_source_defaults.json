@@ -1,0 +1,19 @@
+{
+  "task": "CN_AD",
+  "class_names": [
+    "CN",
+    "AD"
+  ],
+  "layout": "corrected",
+  "mamba_backend": "upstream",
+  "clip_path": "YOUR_LOCAL_CLIP_TEXT_CHECKPOINT",
+  "epochs": 50,
+  "lr": 0.0001,
+  "weight_decay": 0.0005,
+  "label_smoothing": 0.05,
+  "batch_size": 4,
+  "seed": 42,
+  "augmentation": "cn_ad",
+  "provenance": "Inspected full-model source hyperparameters, used as starting points for new corrected-layout training. Historical run settings may differ; this implementation does not reproduce archived full-model predictions or establish their reported accuracy.",
+  "regularization_profile": "binary"
+}

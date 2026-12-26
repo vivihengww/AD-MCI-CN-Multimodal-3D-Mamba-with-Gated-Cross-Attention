@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private ordered scan manifest (no records are distributed)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["sample_id", "subject_id", "image_path", "label", "clinical_sentence"],
+    "properties": {
+      "sample_id": {"type": "string"},
+      "subject_id": {"type": "string"},
+      "image_path": {"type": "string"},
+      "label": {"enum": ["CN", "MCI", "AD"]},
+      "clinical_sentence": {"type": "string"}
+    }
+  }
+}

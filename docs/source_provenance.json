@@ -1,0 +1,12 @@
+{
+  "archived_model_source_sha256": "7f2246ea33419259fa416806fbb8d04f5a6ffa7d326ff61e2a5a7225ec8a03c8",
+  "derivation": "Conv2D, Conv3D, Mamba3D block, CMLP, gated transformer and classifier definitions derived from audited author source; CLIP wrapper refactored for portability. Only corrected depth-plane extraction and spatial token layout are included; legacy layout execution and loading are removed.",
+  "corrected_profile_requires_new_training": true,
+  "binary_archived_model_source_sha256": "a13d128ed486594649ba3ffc039e134cd5ca9e206e743e0d678074b113fead4f",
+  "binary_vs_three_class_regularization": "Binary token/classifier dropout .2 and no Mamba Dropout3d; three-class .4 and .1 respectively. Separate profile.",
+  "historical_reported_layout": "archived",
+  "included_layouts": [
+    "corrected"
+  ],
+  "historical_full_model_predictions_reproduced": false
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASSED",
+  "tasks": {
+    "CN_AD": {
+      "n_scans": 1759,
+      "n_subjects": 764,
+      "all10_subject_disjoint": true,
+      "all_scans_tested_once": true
+    },
+    "CN_MCI": {
+      "n_scans": 2873,
+      "n_subjects": 1085,
+      "all10_subject_disjoint": true,
+      "all_scans_tested_once": true
+    },
+    "MCI_AD": {
+      "n_scans": 1968,
+      "n_subjects": 733,
+      "all10_subject_disjoint": true,
+      "all_scans_tested_once": true
+    },
+    "CN_MCI_AD": {
+      "n_scans": 3300,
+      "n_subjects": 1291,
+      "all10_subject_disjoint": true,
+      "all_scans_tested_once": true
+    }
+  },
+  "raw_data_copied": false,
+  "raw_identifiers_copied": false
+}
