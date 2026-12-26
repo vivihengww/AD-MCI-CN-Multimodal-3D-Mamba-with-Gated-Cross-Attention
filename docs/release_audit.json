@@ -2,15 +2,15 @@
   "status": "PASSED",
   "issues": [],
   "n_files": 87,
-  "total_bytes": 1618663,
+  "total_bytes": 1616469,
   "manifest_excludes": [
     "docs/release_audit.json"
   ],
   "files": [
     {
       "path": ".github/workflows/smoke.yml",
-      "bytes": 433,
-      "sha256": "8f1d29ef38ca56fa1c42d272bd0cf8bbfe0a7b3d7619a17bd3da612df016c684"
+      "bytes": 560,
+      "sha256": "a79ad53fe82fd0c7b8c3e97cb5e9c472e59265fc08af13166341bd6110504f78"
     },
     {
       "path": ".gitignore",
@@ -19,8 +19,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8299,
-      "sha256": "ef25090acc314ab31545800f935795211d72652805b195e888ee677ac6a4cac3"
+      "bytes": 8143,
+      "sha256": "a85927dcb8f8378b433100c78d6c824e4bbc67eaf61ac1718e0c507c324fb8ec"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -104,8 +104,8 @@
     },
     {
       "path": "docs/REPRODUCTION_SCOPE.md",
-      "bytes": 3316,
-      "sha256": "27cc1282e43f431216e69338f04e4a3505d1009ac864dc3a9618696f4162d28f"
+      "bytes": 1656,
+      "sha256": "3e60fb2f4458b4c48fe418caeba083840af9b96cefe111bd80a1cbeb22bd2d40"
     },
     {
       "path": "docs/UPSTREAM_PREPROCESSING.md",
@@ -114,8 +114,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 2951,
-      "sha256": "0b51552accb4c61ef2999cce17334fde67bfba12b26dee37cb5c319acb772fad"
+      "bytes": 2446,
+      "sha256": "918f217ffe97cc0358828f07c08bced84c9c519bea9ffe15ceed806e8200f7d2"
     },
     {
       "path": "docs/backend_validation.json",
